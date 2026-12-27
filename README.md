@@ -2,7 +2,7 @@
 
 # Hello, I'm Aldi Dwi Ryanto 👋
 
-**Android App, Web Developer & Automation Enthusiast.**
+**Android App, Web Developer & Machine Learning Enthusiast.**
 
 ![GitHub followers](https://img.shields.io/github/followers/aldidwiryanto?label=FOLLOWERS&style=for-the-badge&color=007ec6&logo=github)
 ![Profile Views](https://komarev.com/ghpvc/?username=aldidwiryanto&label=PROFILE+VIEWS&style=for-the-badge&color=7b2cbf)
@@ -11,15 +11,20 @@
 
 ## About Me
 
-I work on Android applications, web development, and automation bots—from offline-first mobile POS apps in Kotlin to WhatsApp & Discord bots. I enjoy building practical software with structured data and a simple user experience.
+I build Android apps, web applications, automation bots, and practical machine learning tools. My projects range from offline-first POS apps in Kotlin and Indonesian food nutrition classification using Random Forest to WhatsApp and Discord bots. I care about clean structure, reliable data, and straightforward user experiences.
 
 ## Projects Highlights
 
 | Project | Description | Technology |
 | :--- | :--- | :--- |
+| [Klasifikasi Nutrisi Makanan](https://github.com/aldidwiryanto/klasifikasi-nutrisi-makanan) | ML web app classifying Indonesian traditional foods (TKPI 2017, 1,236 clean rows) into High Carbohydrate, High Fat, or High Protein using Atwater energy rules and Random Forest (97.47% 10-fold CV, 98.79% test accuracy). | Python, Random Forest, HTML, Cloudflare Workers |
 | [RuangTumbuh](https://github.com/aldidwiryanto/RuangTumbuh) | Offline-first Android POS (cashier) and stock management app for UMKM powered by SQLite. | Kotlin, SQLite, Android |
 | [WA Sound Sticker Bot](https://github.com/aldidwiryanto/wa-sound-sticker-bot) | WhatsApp bot that converts videos and images into animated audio stickers with synchronized sound. | Node.js, Baileys, FFmpeg |
 | [Bot Discord](https://github.com/aldidwiryanto/bot-discord) | Discord automation bot built with Python. | Python |
+
+## Live Projects
+
+- 🥗 [Klasifikasi Profil Nutrisi Makanan Indonesia](https://klasifikasi.aldidwi8620.workers.dev/Klasifikasi%20Profil%20Nutrisi%20Makanan%20Indonesia)
 
 ## Technology
 
@@ -30,8 +35,16 @@ I work on Android applications, web development, and automation bots—from offl
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-### Tools & Automation
+### Web & Machine Learning
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+
+### Tools & Deployment
+
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)

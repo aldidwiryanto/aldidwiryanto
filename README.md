@@ -41,7 +41,7 @@ I work on Android applications, web development, and automation bots—from offl
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aldidwiryanto&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aldidwiryanto&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=aldidwiryanto&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aldidwiryanto&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>

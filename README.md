@@ -15,7 +15,7 @@ I build Android apps, web applications, automation bots, and practical machine l
 
 ## Projects Highlights
 
-| Project | Description | Technology |
+| Project | Description | Framework |
 | :--- | :--- | :--- |
 | [Automated Social Media Image Generator](https://github.com/aldidwiryanto/automated-generate-image-for-social-media) | Automated web app for generating social media images with configurable topics & visual styles, generation history logs, and a `/api/latest-image` endpoint. | Next.js, TypeScript, Tailwind CSS, Supabase |
 | [Klasifikasi Nutrisi Makanan](https://github.com/aldidwiryanto/klasifikasi-nutrisi-makanan) | ML web app classifying Indonesian traditional foods (TKPI 2017, 1,236 clean rows) into High Carbohydrate, High Fat, or High Protein using Atwater energy rules and Random Forest (97.47% 10-fold CV, 98.79% test accuracy). | Python, Random Forest, HTML, Cloudflare Workers |

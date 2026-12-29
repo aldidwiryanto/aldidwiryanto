@@ -18,7 +18,7 @@ I build Android apps, web applications, automation bots, and practical machine l
 | Project | Description | Framework |
 | :--- | :--- | :--- |
 | [Automated Social Media Image Generator](https://github.com/aldidwiryanto/automated-generate-image-for-social-media) | Automated web app for generating social media images with configurable topics & visual styles, generation history logs, and a `/api/latest-image` endpoint. | Next.js, TypeScript, Tailwind CSS, Supabase |
-| [Klasifikasi Nutrisi Makanan](https://github.com/aldidwiryanto/klasifikasi-nutrisi-makanan) | ML web app classifying Indonesian traditional foods (TKPI 2017, 1,236 clean rows) into High Carbohydrate, High Fat, or High Protein using Atwater energy rules and Random Forest. | Python, Random Forest, HTML, Cloudflare Workers |
+| [Klasifikasi Nutrisi Makanan](https://github.com/aldidwiryanto/klasifikasi-nutrisi-makanan) | ML web app classifying Indonesian traditional foods into High Carbohydrate, High Fat, or High Protein using Atwater energy rules and Random Forest. | Python, Random Forest, HTML, Cloudflare Workers |
 | [RuangTumbuh](https://github.com/aldidwiryanto/RuangTumbuh) | Offline-first Android POS (cashier) and stock management app for UMKM powered by SQLite. | Kotlin, SQLite, Android |
 | [WA Sound Sticker Bot](https://github.com/aldidwiryanto/wa-sound-sticker-bot) | WhatsApp bot that converts videos and images into animated audio stickers with synchronized sound. | Node.js, Baileys, FFmpeg |
 | [Bot Discord](https://github.com/aldidwiryanto/bot-discord) | Discord automation bot. | Python |

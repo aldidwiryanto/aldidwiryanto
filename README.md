@@ -25,7 +25,8 @@ I build Android apps, web applications, automation bots, and practical machine l
 
 ## Live Projects
 
-- 🥗 [Klasifikasi Profil Nutrisi Makanan Indonesia](https://klasifikasi.aldidwi8620.workers.dev/Klasifikasi%20Profil%20Nutrisi%20Makanan%20Indonesia)
+- [Klasifikasi Profil Nutrisi Makanan Indonesia](https://klasifikasi.aldidwi8620.workers.dev/Klasifikasi%20Profil%20Nutrisi%20Makanan%20Indonesia)
+- [Auto Post and Generate Studio](https://autopost.aldiryanto.my.id/)
 
 ## Technology
 
